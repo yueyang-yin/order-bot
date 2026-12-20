@@ -30,4 +30,4 @@ Then open `main.ipynb`.
 
 ## License
 
-MIT
+Original contributions that the copyright holder has authority to license are licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). Course-example code and other third-party material incorporated into the notebook, including portions matching the DeepLearning.AI OrderBot example, remain subject to their applicable original rights and terms and are excluded from this license grant. Previously released versions retain their applicable licenses.
